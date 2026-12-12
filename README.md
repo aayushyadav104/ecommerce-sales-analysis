@@ -2,4 +2,4 @@
 E-commerce Sales Analysis using Power BI, exploring sales performance, profit, customer trends and business insights.
 ## Dashboard Preview
 
-![E-commerce Dashboard](E-Commerce Dahboard.png)
+![E-commerce Dashboard](E-CommerceDahboard.png)
