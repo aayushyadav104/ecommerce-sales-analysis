@@ -29,4 +29,4 @@ and answer important business questions.
 
 ### SQL File
 
-[ecommerce-performance-analysis.sql](ecommerce-performance-analysis.sql)
+[View SQL Analysis](./Ecommerce%20Performence%20Analysis.sql)
